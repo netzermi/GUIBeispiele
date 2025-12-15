@@ -4,7 +4,7 @@ import javax.swing.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-public class BankGUI {
+public class BankGUI extends JFrame{
     private JRadioButton einzahlungRadioButton;
     private JRadioButton auszahlungRadioButton;
     private JTextField textBetrag;
